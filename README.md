@@ -4,6 +4,8 @@ An Android app for shape matching and circle tracing with Warli art.
 
 **Author:** Vinod Subramanian, [ORCID 0009-0003-3026-340X](https://orcid.org/0009-0003-3026-340X)
 
+**Affiliation:** Faculty of Disability Management and Special Education (FDMSE), Ramakrishna Mission Vivekananda Educational and Research Institute (RKMVERI), Coimbatore Campus
+
 ## Project
 
 WAT is part of the Indian Knowledge Systems (IKS) project *Effect of Warli-Art on Enhancing Fine Motor Skills and Learning of Geometrical Concepts among Students with Intellectual Disabilities*.
