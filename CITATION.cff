@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "WAT: an Android app for shape matching and circle tracing with Warli art"
+version: "1.2"
+abstract: "Part of the Indian Knowledge Systems (IKS) project 'Effect of Warli-Art on Enhancing Fine Motor Skills and Learning of Geometrical Concepts among Students with Intellectual Disabilities'."
+authors:
+  - family-names: "Subramanian"
+    given-names: "Vinod"
+    orcid: "https://orcid.org/0009-0003-3026-340X"
+keywords:
+  - Warli art
+  - Indian Knowledge Systems
+  - intellectual disability
+  - fine motor skills
+  - geometrical concepts
