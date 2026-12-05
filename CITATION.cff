@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "WAT: an Android app for shape matching and circle tracing with Warli art"
 version: "1.2"
+doi: "10.5281/zenodo.24810632"
 abstract: "Part of the Indian Knowledge Systems (IKS) project 'Effect of Warli-Art on Enhancing Fine Motor Skills and Learning of Geometrical Concepts among Students with Intellectual Disabilities'."
 authors:
   - family-names: "Subramanian"
