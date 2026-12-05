@@ -23,7 +23,7 @@ Background music plays while the app is on screen. Requires Android 6 or newer. 
 
 ## Download
 
-Get `WAT.apk` from the [latest release](https://github.com/HakunaaaMatataa/WAT/releases/latest). Android only.
+Get `WAT.apk` from the [latest release](https://github.com/HakunaaaMatataa/wat-app/releases/latest). Android only.
 
 ## Development
 
